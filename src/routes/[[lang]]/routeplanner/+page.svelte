@@ -1,5 +1,45 @@
+<script lang="ts" module>
+  import type { Garden } from '$lib/types/Garden';
+
+  /**
+   * Sent by the route planner iframe to request the details of a garden that are not part of
+   * the `gardens` in the data updates, like its description.
+   */
+  type GardenDetailsRequest = {
+    type: 'get-garden-details';
+    gardenId: string;
+  };
+
+  /** The garden fields that are exposed to the route planner iframe. */
+  type RoutePlannerGardenDetails = Pick<
+    Garden,
+    'id' | 'description' | 'location' | 'facilities' | 'photo'
+  >;
+
+  /**
+   * The reply to a {@link GardenDetailsRequest}.
+   *
+   * `garden` is `null` when the garden doesn't exist or isn't listed, or when loading it
+   * failed; in the last case, `error` is set.
+   */
+  type GardenDetailsResponse = {
+    type: 'garden-details';
+    gardenId: string;
+    garden: RoutePlannerGardenDetails | null;
+    error?: string;
+  };
+
+  const isGardenDetailsRequest = (data: unknown): data is GardenDetailsRequest =>
+    typeof data === 'object' &&
+    data !== null &&
+    (data as GardenDetailsRequest).type === 'get-garden-details' &&
+    typeof (data as GardenDetailsRequest).gardenId === 'string' &&
+    (data as GardenDetailsRequest).gardenId !== '';
+</script>
+
 <script lang="ts">
-  import { getAllListedGardens } from '$lib/api/garden';
+  import { getAllListedGardens, getGarden } from '$lib/api/garden';
+  import { hasGardenDetails } from '$lib/types/Garden';
   import MembershipModal from '$lib/components/Membership/MembershipModal.svelte';
   import { appHasLoaded } from '$lib/stores/app';
   import { resolveOnUserLoaded, user } from '$lib/stores/auth';
@@ -57,6 +97,56 @@
     gardenUnsubscriber = combinedStore.subscribe(sendDataUpdate);
   }
 
+  /**
+   * The `gardens` sent to the iframe mostly don't carry their details (see `MapGarden`),
+   * so the iframe requests them per garden, e.g. when a garden is clicked.
+   */
+  const replyWithGardenDetails = async (source: MessageEventSource, gardenId: string) => {
+    const reply = (response: Omit<GardenDetailsResponse, 'type' | 'gardenId'>) =>
+      (source as Window).postMessage(
+        { type: 'garden-details', gardenId, ...response } satisfies GardenDetailsResponse,
+        import.meta.env.VITE_ROUTEPLANNER_HOST
+      );
+
+    try {
+      const known = $allListedGardens.find((g) => g.id === gardenId);
+      const garden = known && hasGardenDetails(known) ? known : await getGarden(gardenId);
+      if (!garden) {
+        reply({ garden: null });
+        return;
+      }
+      const { id, description, location, facilities, photo } = garden;
+      reply({ garden: { id, description, location, facilities, photo } });
+    } catch (e) {
+      logger.error(`Loading the details of garden ${gardenId} for the route planner failed`, e);
+      reply({ garden: null, error: e instanceof Error ? e.message : String(e) });
+    }
+  };
+
+  const onMessage = async (event: MessageEvent) => {
+    logger.log('wtmg: new event!', event);
+    if (event.origin !== import.meta.env.VITE_ROUTEPLANNER_HOST) return;
+    if (event.data === 'ready') {
+      // No action needed: the iframe is ready.
+    } else if (event.data === 'login-member') {
+      await resolveOnUserLoaded();
+      if ($user && !$user.superfan) {
+        const { hash, search } = page.url;
+        continueUrl = `/routeplanner${search}${hash}`;
+      }
+      showLoginModal = true;
+    } else if (event.data === 'native-nav-back') {
+      goto($lr(routes.HOME));
+    } else if (isGardenDetailsRequest(event.data)) {
+      if (event.source) replyWithGardenDetails(event.source, event.data.gardenId);
+    } else if (typeof event.data !== 'string' && event.data != null) {
+      if (event.data.type === 'hash-update' && event.data.hash !== '') {
+        // Using goto and not replaceState, because https://github.com/sveltejs/kit/issues/10661
+        goto($lr(`/routeplanner${event.data.hash}`), { keepFocus: true, replaceState: true });
+      }
+    }
+  };
+
   onMount(async () => {
     logger.log('Mounting');
     // Load gardens in the background
@@ -73,31 +163,7 @@
       });
     }
 
-    window.addEventListener(
-      'message',
-      async (event) => {
-        logger.log('wtmg: new event!', event);
-        if (event.origin !== import.meta.env.VITE_ROUTEPLANNER_HOST) return;
-        if (event.data === 'ready') {
-          // No action needed: the iframe is ready.
-        } else if (event.data === 'login-member') {
-          await resolveOnUserLoaded();
-          if ($user && !$user.superfan) {
-            const { hash, search } = page.url;
-            continueUrl = `/routeplanner${search}${hash}`;
-          }
-          showLoginModal = true;
-        } else if (event.data === 'native-nav-back') {
-          goto($lr(routes.HOME));
-        } else if (typeof event.data !== 'string' && event.data != null) {
-          if (event.data.type === 'hash-update' && event.data.hash !== '') {
-            // Using goto and not replaceState, because https://github.com/sveltejs/kit/issues/10661
-            goto($lr(`/routeplanner${event.data.hash}`), { keepFocus: true, replaceState: true });
-          }
-        }
-      },
-      false
-    );
+    window.addEventListener('message', onMessage, false);
   });
 
   afterNavigate(async (navigation) => {
@@ -135,6 +201,7 @@
     if (gardenUnsubscriber) {
       gardenUnsubscriber();
     }
+    if (browser) window.removeEventListener('message', onMessage, false);
   });
 
   function injectParams(params: URLSearchParams) {
