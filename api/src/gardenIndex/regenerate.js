@@ -54,6 +54,7 @@ const windowMs = () => (projectID.value().startsWith('demo-') ? 2_000 : 30_000);
  * - `scheduledFor`: when the latest task was scheduled to run
  *
  * @typedef {{ taskSeq: number; at: number }} Schedule
+ * - at: when the task is scheduled
  * @typedef {{ taskSeq: number }} RegenTaskData
  */
 
@@ -70,9 +71,12 @@ const getStateRef = () => systemDoc(STATE_DOC_ID);
  */
 async function enqueue({ taskSeq, at }) {
   // Deterministic id: if this trigger is retried after enqueueing, the duplicate is rejected.
+  // `at` is included because `taskSeq` restarts when the state document is reset (e.g. by
+  // e2e tests that clear Firestore), while Cloud Tasks (and its emulator) keep rejecting
+  // names of tasks that already ran: an id from `taskSeq` alone would silently never run.
   // Hashed, because sequential task names hurt Cloud Tasks performance.
   // https://docs.cloud.google.com/tasks/docs/manage-cloud-task-scaling#named_tasks
-  const id = createHash('sha256').update(`garden-regen-${taskSeq}`).digest('hex');
+  const id = createHash('sha256').update(`garden-regen-${taskSeq}-${at}`).digest('hex');
   const [resourceName, targetUri] = await getFunctionUrl(TASK_FUNCTION_NAME);
   /** @type {TaskQueue<RegenTaskData>} */
   const queue = getFunctions().taskQueue(resourceName);

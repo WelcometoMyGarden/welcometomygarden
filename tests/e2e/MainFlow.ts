@@ -7,6 +7,7 @@ import type { DocumentReference } from 'firebase-admin/firestore';
 import type { UserPrivate } from '$lib/models/User';
 import { USERS_PRIVATE } from '$lib/api/collections';
 import { urlPathPrefix } from '$lib/util/translation-shared';
+import { GARDEN_INDEXED, getGardenIndexStatus } from '../util';
 
 /**
  * A test flow that tests the main, including some detailed redirect handling.
@@ -93,6 +94,25 @@ export class MainFlowTest extends GenericFlow {
     // Wait for redirect to confirm addition
     // TODO: check for the copy "Your garden" to appear
     await openedLinkPage.waitForURL(`${this.baseURL}/explore/**`);
+
+    // The map loads gardens from a generated index file, of which the (debounced) generation
+    // takes a moment. Robot 1 sees its own garden regardless, but robot 2 will only find it
+    // on the map once it is in the index.
+    // The debounce window is 2s on the demo project, but 30s on staging: there, a regeneration
+    // shortly after an earlier one (e.g. by a previous test run) is delayed until the window ends.
+    const indexTimeout = this.useDemoProject ? 4000 : 35000;
+    if (!this.useDemoProject) {
+      this.testInfo.setTimeout(this.testInfo.timeout + indexTimeout);
+    }
+    const { uid } = await auth.getUserByEmail(email);
+    await expect
+      .poll(() => getGardenIndexStatus({ useDemoProject: this.useDemoProject, gardenId: uid }), {
+        message: 'the new garden should appear in the listed gardens index',
+        intervals: [500],
+        timeout: indexTimeout
+      })
+      .toBe(GARDEN_INDEXED);
+
     // Close unnecessary tabs
     await Promise.all([openedLinkPage.close(), mailpitPage.close()]);
   }
