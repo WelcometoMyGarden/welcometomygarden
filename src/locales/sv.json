@@ -53,6 +53,8 @@
   },
   "navigation": {
     "banner": {
+      "gift-card": "Letar du efter en julklapp? {link} 🎁🏕️",
+      "gift-card-link-text": "Ge bort ett WTMG-medlemskap",
       "answer": "Anmälan till vår {link} är nu öppen – vi hoppas att vi ses där! 🎉🚴",
       "single-link": "Vår WTMG-app är här! {link}. 🥳🏕️",
       "double-link": "Vår WTMG-app är här! Hämta den nu för {iPhone} eller {Android}. 🥳🏕️",

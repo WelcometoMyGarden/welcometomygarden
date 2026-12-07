@@ -18,7 +18,7 @@
   import { coerceToMainLanguageENBlank } from '$lib/util/get-browser-lang';
   import { lr } from '$lib/util/translation-helpers';
   import type { ClickOutsideEvent } from '$lib/attachments/click-outside';
-  import TemporaryAppNavBannerContent from '../../TemporaryAppNoticeBanner.svelte';
+  import GiftCardBannerContent from '../../GiftCardBanner.svelte';
 
   interface Props {
     isOpen?: boolean;
@@ -93,7 +93,7 @@
       <span>{@html $renewalNoticeContent?.answerHtml}</span>
     {:else if $shouldShowBanner}
       <span>
-        <TemporaryAppNavBannerContent />
+        <GiftCardBannerContent />
       </span>
       <!-- <span
         >{@html $_('navigation.banner.answer', {

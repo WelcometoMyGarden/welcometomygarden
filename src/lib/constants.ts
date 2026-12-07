@@ -4,6 +4,7 @@ export const emailAsLink = `<a class="link" href="${mailToSupportHref}">${SUPPOR
 export const SHOP_URL = 'https://shop.welcometomygarden.org/';
 // Note: the help center URL is not here, since it is localized
 export const SLOWBY_URL = 'https://slowby.travel';
+export const GIFT_CARD_URL = 'https://billing.welcometomygarden.org/b/7sY28r2is3EcbNf8XzenS11';
 export const DONATION_URL = 'https://donate.stripe.com/14k4kf26r2sjfLO3ce';
 export const COMMUNITY_TRANSLATIONS_URL =
   'https://github.com/WelcometoMyGarden/welcometomygarden#translations';

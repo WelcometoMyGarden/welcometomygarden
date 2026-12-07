@@ -1,4 +1,4 @@
-import { derived, get } from 'svelte/store';
+import { derived, get, writable } from 'svelte/store';
 import { user } from './auth';
 import { locale, t } from 'svelte-i18n';
 import { lr } from '$lib/util/translation-helpers';
@@ -7,7 +7,6 @@ import { MEMBERSHIP_YEARLY_AMOUNTS } from '$lib/constants';
 import { anchorText } from '$lib/util/translation-helpers';
 import routes from '$lib/routes';
 import { PlausibleEvent } from '$lib/types/Plausible';
-import { hasAnyNativePushRegistration } from '$lib/util/push-registrations';
 import { isRenewalPeriod } from '$lib/util/is-renewal-period';
 
 export const hasValidSubscription = derived(user, ($user) =>
@@ -118,13 +117,16 @@ export const renewalNoticeContent = derived(
 //   // $subscriptionJustEnded || $user?.superfan === true || $user?.garden != null
 // );
 // C: General announcement, also for visitors (does not exclude $subscriptionJustEnded)
-// export const shouldShowBanner = writable(true);
+// Currently used for the gift card announcement, shown to all users.
+export const shouldShowBanner = writable(true);
 
-// Temporary condition: show banner if
+// D: Show banner if
 // - default "subscriptionJustEnded" conditions
 // - the user does not have any native push registration yet
-export const shouldShowBanner = derived(
-  [subscriptionJustEnded, hasAnyNativePushRegistration],
-  ([$subscriptionJustEnded, $hasAnyNativePushRegistration]) =>
-    $subscriptionJustEnded || !$hasAnyNativePushRegistration
-);
+// (previously used for the app announcement banner, see TemporaryAppNoticeBanner.svelte)
+// import { hasAnyNativePushRegistration } from '$lib/util/push-registrations';
+// export const shouldShowBanner = derived(
+//   [subscriptionJustEnded, hasAnyNativePushRegistration],
+//   ([$subscriptionJustEnded, $hasAnyNativePushRegistration]) =>
+//     $subscriptionJustEnded || !$hasAnyNativePushRegistration
+// );
