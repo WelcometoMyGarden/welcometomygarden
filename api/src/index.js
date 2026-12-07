@@ -33,7 +33,6 @@ if (!getApps().length) {
 
 const { region: regionV1, RESET_VALUE } = require('firebase-functions/v1');
 const { updateEmail } = require('./auth');
-const { doBackup } = require('./storage');
 const { onMessageCreate, onChatCreate } = require('./chat');
 const { onPushRegistrationWrite } = require('./user/onPushRegistrationWrite');
 
@@ -294,11 +293,7 @@ exports.regenerateGardenIndex = onTaskDispatched(
 // Firebase Auth scheduled replication
 
 // Scheduled tasks
-// 03:30 CDT (Iowa, us-central1 location) time in CET is 10:30 AM
-// The schedule seems to be interpreted in Iowa time, but the timestamps on the output
-// filenames are in CET.
-// https://cloud.google.com/appengine/docs/legacy/standard/python/config/cronref#custom-interval
-exports.backupFirestoreV2 = onSchedule('every day 03:30', doBackup);
+//
 // Run every hour
 exports.handleRenewalsV2 = onSchedule('0 * * * *', handleRenewals);
 exports.refreshAuthTableV2 = onSchedule(
