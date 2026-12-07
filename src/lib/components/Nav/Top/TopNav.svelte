@@ -15,7 +15,7 @@
   } from '$lib/stores/subscription';
   import { lr } from '$lib/util/translation-helpers';
   import { signInLinkWithGarden } from '$lib/components/Map/Map.svelte';
-  import TemporaryAppNavBannerContent from '../TemporaryAppNoticeBanner.svelte';
+  import GiftCardBannerContent from '../GiftCardBanner.svelte';
 
   let firstName = $derived($user ? $user.firstName : '');
 </script>
@@ -33,7 +33,7 @@
       {:else}
         <!-- generic banner, logic is configurable via $shouldShowBanner (don't exclude the renewal case there) -->
         <span>
-          <TemporaryAppNavBannerContent />
+          <GiftCardBannerContent />
           <!-- {@html $_('navigation.banner.answer', {
             values: {
               link: anchorText({

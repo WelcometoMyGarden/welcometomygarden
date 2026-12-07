@@ -53,6 +53,8 @@
   },
   "navigation": {
     "banner": {
+      "gift-card": "Cauți un cadou de Crăciun? {link} 🎁🏕️",
+      "gift-card-link-text": "Oferă un abonament WTMG",
       "answer": "Înscrierile pentru {link} sunt acum deschise - sperăm să te vedem acolo! 🎉🚴",
       "single-link": "Aplicația noastră WTMG este aici! {link}. 🥳🏕️",
       "double-link": "Aplicația noastră WTMG este aici! Descarc-o acum pentru {iPhone} sau {Android}. 🥳🏕️",

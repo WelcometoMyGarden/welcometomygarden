@@ -67,6 +67,8 @@
   },
   "navigation": {
     "banner": {
+      "gift-card": "Auf der Suche nach einem Weihnachtsgeschenk? {link} 🎁🏕️",
+      "gift-card-link-text": "Verschenke eine WTMG-Mitgliedschaft",
       "answer": "Die Anmeldung für unser {link} ist jetzt geöffnet – wir hoffen, dich dort zu sehen! 🎉🚴",
       "single-link": "Unsere WTMG-App ist da! {link}. 🥳🏕️",
       "double-link": "Unsere WTMG-App ist da! Hol sie dir jetzt für {iPhone} oder {Android}. 🥳🏕️",

@@ -53,6 +53,8 @@
   },
   "navigation": {
     "banner": {
+      "gift-card": "Szukasz prezentu na Święta? {link} 🎁🏕️",
+      "gift-card-link-text": "Podaruj subskrypcję WTMG",
       "answer": "Rejestracja na nasze {link} jest już otwarta – mamy nadzieję, że się tam spotkamy! 🎉🚴",
       "single-link": "Nasza aplikacja WTMG jest już dostępna! {link}. 🥳🏕️",
       "double-link": "Nasza aplikacja WTMG jest już dostępna! Pobierz ją teraz na {iPhone} lub {Android}. 🥳🏕️",

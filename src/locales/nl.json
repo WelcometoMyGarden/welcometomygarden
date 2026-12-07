@@ -60,6 +60,8 @@
   },
   "navigation": {
     "banner": {
+      "gift-card": "Op zoek naar een kerstcadeau? {link} 🎁🏕️",
+      "gift-card-link-text": "Geef een WTMG-lidmaatschap",
       "answer": "Inschrijvingen voor ons {link} zijn nu open - hopelijk tot dan! 🎉🚴",
       "link-text": "Download hem nu",
       "single-link": "Onze WTMG-app is er! {link}. 🥳🏕️",
