@@ -71,8 +71,10 @@
                   uppercase
                   orange
                   arrow
-                  minWidth="20rem">{$_('generics.become-member')}</Button
+                  minWidth="20rem"
                 >
+                  {$_('generics.become-member')}
+                </Button>
                 <SocialProof centerRelative />
               </div>
             {/if}
@@ -85,17 +87,19 @@
               inverse
               link
               orange
-              xsmall>{$_('about-superfan.video-section.blog-link-text')}</Button
+              xsmall
             >
+              {$_('about-superfan.video-section.blog-link-text')}
+            </Button>
           </div>
         </div>
       {/snippet}
     </InnerVideoSection>
   </PaddedSection>
   <PaddedSection>
-    <Heading caption={$_('about-superfan.for-superfans-section.slug')}
-      >{$_('about-superfan.for-superfans-section.title')}</Heading
-    >
+    <Heading caption={$_('about-superfan.for-superfans-section.slug')}>
+      {$_('about-superfan.for-superfans-section.title')}
+    </Heading>
     <ValuePoints />
     <div style="margin-bottom: var(--spacing-medium)"></div>
   </PaddedSection>
@@ -113,9 +117,9 @@
       </div>
       <h2 class="team-title">{$_('about-superfan.team-section.title')}</h2>
       <p class="team-text">{$_('about-superfan.team-section.description')}</p>
-      <Button href={$lr(routes.ABOUT_US)} uppercase orange arrow centered
-        >{$_('about-superfan.team-section.meet-team-button')}</Button
-      >
+      <Button href={$lr(routes.ABOUT_US)} uppercase orange arrow centered>
+        {$_('about-superfan.team-section.meet-team-button')}
+      </Button>
     </MarketingBlock>
   </PaddedSection>
   <PaddedSection desktopOnly>
@@ -143,8 +147,10 @@
           utm_content: 'membership_faq'
         })}
         uppercase
-        target="_blank">{$_('about-superfan.faq-section.contact-section.contact-button')}</Button
+        target="_blank"
       >
+        {$_('about-superfan.faq-section.contact-section.contact-button')}
+      </Button>
     </div>
   </PaddedSection>
 </MarketingStyleWrapper>

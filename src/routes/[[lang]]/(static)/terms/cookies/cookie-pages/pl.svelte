@@ -54,8 +54,9 @@
   <tbody>
     <tr>
       <td>car-notice-dismissed</td>
-      <td>Gdy klikniesz, aby zamknąć ostrzeżenie przed podróżowaniem samochodem na naszej mapie.</td
-      >
+      <td>
+        Gdy klikniesz, aby zamknąć ostrzeżenie przed podróżowaniem samochodem na naszej mapie.
+      </td>
       <td>Aby uniknąć ponownego wyświetlania tego powiadomienia.</td>
       <td>1 rok</td>
     </tr>
@@ -76,8 +77,9 @@
 <p>
   <a
     href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
-    >Web storage</a
   >
+    Web storage
+  </a>
   to alternatywna technologia przechowywania informacji w twojej przeglądarce; automatycznie ustawiamy
   następujące informacje:
 </p>
@@ -112,8 +114,9 @@
         strony w swojej przeglądarce. Nigdy nie jest to wysyłane na żaden serwer.
         <a
           href="https://github.com/sveltejs/kit/blob/36b0168dfa487ad27c223090345e7d8d0ddaefff/packages/kit/src/runtime/client/client.js#L37-L40."
-          >Więcej informacji na tej stronie internetowej.</a
         >
+          Więcej informacji na tej stronie internetowej.
+        </a>
       </td>
     </tr>
   </tbody>
@@ -125,10 +128,11 @@
   Firebase posiada stronę opisującą,
   <a
     href="https://firebase.google.com/support/privacy/#examples-end-user-data-processed-by-firebase"
-    >jakiego rodzaju dane przechowuje</a
-  >. Pamiętaj, że z Firebase korzystamy wyłącznie z usług &quot;Cloud Functions for Firebase&quot;,
-  &quot;Firebase Authentication&quot; oraz &quot;Cloud Firestore&quot;. Wszystkie inne usługi
-  wyłączyliśmy lub z nich nie korzystamy.
+  >
+    jakiego rodzaju dane przechowuje
+  </a>. Pamiętaj, że z Firebase korzystamy wyłącznie z usług &quot;Cloud Functions for
+  Firebase&quot;, &quot;Firebase Authentication&quot; oraz &quot;Cloud Firestore&quot;. Wszystkie
+  inne usługi wyłączyliśmy lub z nich nie korzystamy.
 </p>
 <p>
   Aby dowiedzieć się więcej o informacjach, które gromadzimy podczas zakładania konta, przeczytaj
@@ -144,9 +148,9 @@
 </p>
 <p>
   W przeciwieństwie do wielu innych rozwiązań analitycznych, Plausible
-  <a href="https://plausible.io/privacy-focused-web-analytics"
-    >nie przechowuje <em>żadnych</em> plików cookie</a
-  >
+  <a href="https://plausible.io/privacy-focused-web-analytics">
+    nie przechowuje <em>żadnych</em> plików cookie
+  </a>
   ani danych witryny w twojej przeglądarce. Oznacza to, że my, ani nasz dostawca usług analitycznych,
   <strong>nie <em>możemy</em>:</strong>
 </p>
@@ -157,8 +161,9 @@
 </ul>
 <p>
   Aby dowiedzieć się więcej o przyjaznym dla prywatności sposobie, w jaki Plausible zbiera
-  statystyki, przeczytaj <a href="https://plausible.io/data-policy">ich politykę dotyczącą danych</a
-  >.
+  statystyki, przeczytaj <a href="https://plausible.io/data-policy">
+    ich politykę dotyczącą danych
+  </a>.
 </p>
 <h3>5. Więcej informacji</h3>
 <p>
@@ -166,8 +171,10 @@
   pewien, czy czegoś potrzebujesz, czy nie, zazwyczaj bezpieczniej jest pozostawić pliki cookie
   włączone - na wypadek, gdyby miały wpływ na jedną z funkcji, z których korzystasz na naszej
   stronie. Jeśli nadal szukasz więcej informacji, możesz skontaktować się z nami pod adresem <a
-    href="mailto:support@welcometomygarden.org">support@welcometomygarden.org</a
-  >.
+    href="mailto:support@welcometomygarden.org"
+  >
+    support@welcometomygarden.org
+  </a>.
 </p>
 
 <style src="../style.css"></style>

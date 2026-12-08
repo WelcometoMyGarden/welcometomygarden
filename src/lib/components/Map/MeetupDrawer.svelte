@@ -121,8 +121,9 @@
     <section class="main">
       <header>
         <div class="mb-l garden-title">
-          <Text weight="w600" size="l" class="garden-title-text">WTMG meetup - {meetupDateStr}</Text
-          >
+          <Text weight="w600" size="l" class="garden-title-text">
+            WTMG meetup - {meetupDateStr}
+          </Text>
           <div class="top-buttons">
             <button class="close-button" onclick={onclose} data-swipe-ignore>
               <Icon icon={crossIcon} />

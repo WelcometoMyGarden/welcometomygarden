@@ -71,12 +71,14 @@
               trackEvent(PlausibleEvent.OPEN_MEMBERSHIP_MODAL, {
                 source: 'routeplanner'
               });
-            }}>{$t('routeplanner.modal.button-label')}</Button
+            }}
           >
+            {$t('routeplanner.modal.button-label')}
+          </Button>
         {:else}
-          <Button medium centered href={createSignInURL()}
-            >{$t('routeplanner.modal.button-label')}</Button
-          >
+          <Button medium centered href={createSignInURL()}>
+            {$t('routeplanner.modal.button-label')}
+          </Button>
         {/if}
       </div>
     </div>

@@ -58,8 +58,8 @@
           <tr><td>Device ID</td><td>{$deviceId}</td></tr>
           <tr>
             <td>OS version</td>
-            <td
-              >{info.operatingSystem}
+            <td>
+              {info.operatingSystem}
               {info.osVersion}
               {Capacitor.getPlatform() === 'android' ? `(sdk: ${info.androidSDKVersion})` : ''}
             </td>
@@ -90,8 +90,10 @@
         }
       });
       window.location.reload();
-    }}>Bust cache</Button
+    }}
   >
+    Bust cache
+  </Button>
   {#if Capacitor.isNativePlatform()}
     <Button
       xxsmall

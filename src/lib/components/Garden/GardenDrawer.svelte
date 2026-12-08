@@ -444,9 +444,9 @@
             {#if $user?.superfan}
               <button class="button-save" class:is-saved={isSaved} onclick={saveGarden}>
                 <Icon icon={isSaved ? heartIconFill : heartIcon} />
-                <Text class="button-save__text" weight="inherit"
-                  >{isSaved ? $_('garden.drawer.saved') : $_('garden.drawer.save')}</Text
-                >
+                <Text class="button-save__text" weight="inherit">
+                  {isSaved ? $_('garden.drawer.saved') : $_('garden.drawer.save')}
+                </Text>
               </button>
             {/if}
             <button class="close-button" onclick={onclose} data-swipe-ignore>
@@ -464,16 +464,16 @@
       </header>
       <div class="drawer-content-area">
         <div class="description" bind:this={descriptionEl}>
-          <Text
-            >{$user?.superfan
+          <Text>
+            {$user?.superfan
               ? gardenDetails.description
               : (gardenDetails.description ?? '').replaceAll(
                   phoneRegex,
                   // With client-side code, we replace this with more aesthetic HTML & CSS (see above).
                   // We can not use the @html directive here, because of a high XSS injection risk.
                   (match) => `[${'*'.repeat(match.length)}]`
-                )}</Text
-          >
+                )}
+          </Text>
           {#if isPhoneNumberInDescription && !$user?.superfan}
             <p class="phone-notice">
               <span style="font-style: normal;">🔐 </span>{$_('garden.drawer.phone-notice')}

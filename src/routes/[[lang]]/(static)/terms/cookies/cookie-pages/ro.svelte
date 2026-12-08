@@ -75,8 +75,9 @@
 <p>
   <a
     href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
-    >Web storage</a
   >
+    Web storage
+  </a>
   este o tehnologie alternativă pentru stocarea informațiilor în browserul tău; setăm automat aceste informații:
 </p>
 <table>
@@ -112,8 +113,9 @@
         web.
         <a
           href="https://github.com/sveltejs/kit/blob/36b0168dfa487ad27c223090345e7d8d0ddaefff/packages/kit/src/runtime/client/client.js#L37-L40."
-          >Mai multe informații pe această pagină web.</a
         >
+          Mai multe informații pe această pagină web.
+        </a>
       </td>
     </tr>
   </tbody>
@@ -125,10 +127,11 @@
   aplicației. Firebase are o pagină care detaliază
   <a
     href="https://firebase.google.com/support/privacy/#examples-end-user-data-processed-by-firebase"
-    >ce tip de date stochează</a
-  >. Ține cont că, din Firebase, folosim doar serviciile &quot;Cloud Functions for Firebase&quot;,
-  &quot;Firebase Authentication&quot; și &quot;Cloud Firestore&quot;. Am dezactivat, sau nu folosim,
-  toate celelalte servicii.
+  >
+    ce tip de date stochează
+  </a>. Ține cont că, din Firebase, folosim doar serviciile &quot;Cloud Functions for
+  Firebase&quot;, &quot;Firebase Authentication&quot; și &quot;Cloud Firestore&quot;. Am dezactivat,
+  sau nu folosim, toate celelalte servicii.
 </p>
 <p>
   Pentru a afla mai multe despre informațiile pe care le colectăm atunci când îți creezi un cont,
@@ -144,9 +147,9 @@
 </p>
 <p>
   Spre deosebire de multe alte soluții de analiză, Plausible
-  <a href="https://plausible.io/privacy-focused-web-analytics"
-    >nu stochează <em>niciun</em> cookie</a
-  >
+  <a href="https://plausible.io/privacy-focused-web-analytics">
+    nu stochează <em>niciun</em> cookie
+  </a>
   sau date ale site-ului în browserul tău. Aceasta înseamnă că noi, sau furnizorul nostru de servicii
   de analiză, <strong>nu <em>putem</em>:</strong>
 </p>
@@ -157,9 +160,9 @@
 </ul>
 <p>
   Pentru a afla mai multe despre modul în care Plausible respectă confidențialitatea atunci când
-  colectează statistici, citește <a href="https://plausible.io/data-policy"
-    >politica lor privind datele</a
-  >.
+  colectează statistici, citește <a href="https://plausible.io/data-policy">
+    politica lor privind datele
+  </a>.
 </p>
 <h3>5. Mai multe informații</h3>
 <p>
@@ -167,8 +170,10 @@
   despre care nu ești sigur dacă ai nevoie sau nu, de obicei este mai sigur să lași cookie-urile
   activate - doar în cazul în care interacționează cu una dintre funcțiile pe care le folosești pe
   site-ul nostru. Dacă mai cauți informații suplimentare, ne poți contacta la <a
-    href="mailto:support@welcometomygarden.org">support@welcometomygarden.org</a
-  >.
+    href="mailto:support@welcometomygarden.org"
+  >
+    support@welcometomygarden.org
+  </a>.
 </p>
 
 <style src="../style.css"></style>

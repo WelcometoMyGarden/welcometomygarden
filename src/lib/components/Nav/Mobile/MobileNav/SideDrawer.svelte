@@ -134,8 +134,10 @@
           onclick={() => {
             trackEvent(PlausibleEvent.VISIT_RULES, { source: 'side_navbar' });
             ontoggle();
-          }}>{$_('generics.rules')}</a
+          }}
         >
+          {$_('generics.rules')}
+        </a>
       </li>
       {#if $user?.superfan}
         <li>
@@ -175,7 +177,8 @@
             }}
             {target}
             class:active={$currentRoute === route}
-            >{name}
+          >
+            {name}
           </a>
         </li>
       {/each}

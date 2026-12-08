@@ -21,8 +21,8 @@
     new Intl.DateTimeFormat(locale, { dateStyle: 'full' }).format(date);
 </script>
 
-<MarketingBlock backgroundColor="var(--color-beige-light)"
-  ><div class="wrapper">
+<MarketingBlock backgroundColor="var(--color-beige-light)">
+  <div class="wrapper">
     <div class="icon">
       <!-- TODO: localize alt -->
       <img src="/images/logo-emblem.svg" alt="The WTMG Logo" />
@@ -35,8 +35,10 @@
       </h1>
       <div class="period">
         <span class="from">{formatDate($locale ?? 'en', now)}</span>
-        <span class="to"><span class="arrow">→</span> {formatDate($locale ?? 'en', periodEnd)}</span
-        >
+        <span class="to">
+          <span class="arrow">→</span>
+          {formatDate($locale ?? 'en', periodEnd)}
+        </span>
       </div>
       <ul class="features checklist">
         {#each getNodeArray('payment-superfan.overview-section.features', $locale ?? undefined) as feature}

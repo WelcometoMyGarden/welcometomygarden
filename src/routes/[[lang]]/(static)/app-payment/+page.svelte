@@ -117,9 +117,9 @@
         {$_('payment-superfan.payment-section.app-fallback.success-title')}
       </p>
       <div class="btn-succeeded">
-        <Button small centered href={successAppLink()}
-          >{$_('payment-superfan.payment-section.app-fallback.continue-button')}</Button
-        >
+        <Button small centered href={successAppLink()}>
+          {$_('payment-superfan.payment-section.app-fallback.continue-button')}
+        </Button>
       </div>
     </PaddedSection>
   {:else}

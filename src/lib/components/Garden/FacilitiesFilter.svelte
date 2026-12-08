@@ -126,8 +126,10 @@
         small
         onclick={() => {
           show = false;
-        }}>{$_('garden.filter.apply-filter')}</Button
+        }}
       >
+        {$_('garden.filter.apply-filter')}
+      </Button>
     </div>
   {/snippet}
 </Modal>

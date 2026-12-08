@@ -34,10 +34,10 @@
 <h3>3. Las cookies que establecemos</h3>
 <p>
   Cuando eres un nuevo visitante en nuestro sitio web, tratamos de establecer solo las cookies
-  estrictamente necesarias para proporcionar los servicios de <span class="notranslate"
-    >Welcome To My Garden</span
-  >. Cuando es posible, utilizamos cookies de sesión: cookies que expiran automáticamente después de
-  cerrar tu navegador.
+  estrictamente necesarias para proporcionar los servicios de <span class="notranslate">
+    Welcome To My Garden
+  </span>. Cuando es posible, utilizamos cookies de sesión: cookies que expiran automáticamente
+  después de cerrar tu navegador.
 </p>
 <p>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies">Las cookies HTTP</a>
@@ -77,8 +77,9 @@
 <p>
   <a
     href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
-    >El almacenamiento web</a
   >
+    El almacenamiento web
+  </a>
   es una tecnología alternativa para almacenar información en tu navegador. Establecemos estas piezas
   de información automáticamente:
 </p>
@@ -114,8 +115,9 @@
         página anterior en tu navegador. Esto nunca se envía a ningún servidor web.
         <a
           href="https://github.com/sveltejs/kit/blob/36b0168dfa487ad27c223090345e7d8d0ddaefff/packages/kit/src/runtime/client/client.js#L37-L40."
-          >Más información en esta página web.</a
         >
+          Más información en esta página web.
+        </a>
       </td>
     </tr>
   </tbody>
@@ -127,8 +129,9 @@
   Firebase tiene una página que detalla
   <a
     href="https://firebase.google.com/support/privacy/#examples-end-user-data-processed-by-firebase"
-    >qué tipo de datos almacena</a
-  >. Ten en cuenta que de Firebase, solo utilizamos los servicios "Cloud Functions for Firebase",
+  >
+    qué tipo de datos almacena
+  </a>. Ten en cuenta que de Firebase, solo utilizamos los servicios "Cloud Functions for Firebase",
   "Firebase Authentication" y "Cloud Firestore". Hemos deshabilitado, o no estamos utilizando, todos
   los demás servicios.
 </p>
@@ -147,9 +150,9 @@
 </p>
 <p>
   A diferencia de muchas otras soluciones de análisis, Plausible
-  <a href="https://plausible.io/privacy-focused-web-analytics"
-    >no almacena <em>ninguna</em> cookie</a
-  >
+  <a href="https://plausible.io/privacy-focused-web-analytics">
+    no almacena <em>ninguna</em> cookie
+  </a>
   ni datos del sitio en tu navegador. Esto significa que nosotros, o nuestro proveedor de servicios de
   análisis,
   <strong><em>no podemos</em>:</strong>
@@ -170,8 +173,10 @@
   de lo que no estás seguro de necesitar o no, generalmente es más seguro dejar las cookies
   habilitadas, por si acaso interactúan con una de las características que utilizas en nuestro
   sitio. Si todavía estás buscando más información, puedes contactarnos en <a
-    href="mailto:support@welcometomygarden.org">support@welcometomygarden.org</a
-  >.
+    href="mailto:support@welcometomygarden.org"
+  >
+    support@welcometomygarden.org
+  </a>.
 </p>
 
 <style src="../style.css"></style>

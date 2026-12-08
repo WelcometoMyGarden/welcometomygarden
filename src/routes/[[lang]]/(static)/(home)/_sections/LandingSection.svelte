@@ -41,11 +41,11 @@
     <div class="welcome-text">
       <p>{$_('index.intro.copy')}</p>
       <p>
-        {$_('index.intro.garden-count-before')}{' '}<span class="garden-count"
-          >{#if !$isInitializingFirebase}
+        {$_('index.intro.garden-count-before')}{' '}<span class="garden-count">
+          {#if !$isInitializingFirebase}
             <GardenCounter />
-          {/if}{' '}{$_('index.intro.garden-count-noun')}</span
-        >{$_('index.intro.garden-count-after')}
+          {/if}{' '}{$_('index.intro.garden-count-noun')}
+        </span>{$_('index.intro.garden-count-after')}
       </p>
     </div>
     <div class="welcome-buttons">

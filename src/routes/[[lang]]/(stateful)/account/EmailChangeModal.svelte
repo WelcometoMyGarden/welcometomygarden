@@ -94,8 +94,10 @@
           uppercase
           small
           type="submit"
-          onclick={submitEmailChange}>{$_('account.change-email.modal.button-label')}</Button
+          onclick={submitEmailChange}
         >
+          {$_('account.change-email.modal.button-label')}
+        </Button>
       {/if}
     </div>
   {/snippet}

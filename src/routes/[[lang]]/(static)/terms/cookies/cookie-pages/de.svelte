@@ -35,10 +35,10 @@
 <h3>3. Die von uns gesetzten Cookies</h3>
 <p>
   Wenn du ein neuer Besucher auf unserer Website bist, versuchen wir, nur die Cookies zu setzen, die
-  unbedingt erforderlich sind, um die Dienste von <span class="notranslate"
-    >Welcome To My Garden</span
-  > bereitzustellen. Wenn möglich, verwenden wir Sitzungscookies: Cookies, die automatisch ablaufen, nachdem
-  du deinen Browser geschlossen hast.
+  unbedingt erforderlich sind, um die Dienste von <span class="notranslate">
+    Welcome To My Garden
+  </span> bereitzustellen. Wenn möglich, verwenden wir Sitzungscookies: Cookies, die automatisch ablaufen,
+  nachdem du deinen Browser geschlossen hast.
 </p>
 <p>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies">HTTP-Cookies</a>
@@ -78,8 +78,9 @@
 <p>
   <a
     href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
-    >Web Storage</a
   >
+    Web Storage
+  </a>
   ist eine alternative Technologie, um Informationen in deinem Browser zu speichern. Wir setzen diese
   Informationen automatisch:
 </p>
@@ -114,8 +115,9 @@
         Seite in deinem Browser zurückkehrst. Dies wird niemals an einen Webserver gesendet.
         <a
           href="https://github.com/sveltejs/kit/blob/36b0168dfa487ad27c223090345e7d8d0ddaefff/packages/kit/src/runtime/client/client.js#L37-L40."
-          >Mehr Informationen auf dieser Webseite.</a
         >
+          Mehr Informationen auf dieser Webseite.
+        </a>
       </td>
     </tr>
   </tbody>
@@ -127,10 +129,11 @@
   Anwendung ordnungsgemäß funktioniert. Firebase hat eine Seite, auf der
   <a
     href="https://firebase.google.com/support/privacy/#examples-end-user-data-processed-by-firebase"
-    >beschrieben wird, welche Arten von Daten gespeichert werden</a
-  >. Bitte beachte, dass wir von Firebase nur die Dienste &quot;Cloud Functions for Firebase&quot;,
-  &quot;Firebase Authentication&quot; und &quot;Cloud Firestore&quot; verwenden. Alle anderen
-  Dienste haben wir deaktiviert oder nutzen sie nicht.
+  >
+    beschrieben wird, welche Arten von Daten gespeichert werden
+  </a>. Bitte beachte, dass wir von Firebase nur die Dienste &quot;Cloud Functions for
+  Firebase&quot;, &quot;Firebase Authentication&quot; und &quot;Cloud Firestore&quot; verwenden.
+  Alle anderen Dienste haben wir deaktiviert oder nutzen sie nicht.
 </p>
 <p>
   Lies unsere <a href={$lr(routes.PRIVACY_POLICY)}>Datenschutzerklärung</a>, um mehr darüber zu
@@ -168,8 +171,10 @@
   nicht sicher bist, ob du es brauchst oder nicht, ist es in der Regel sicherer, Cookies aktiviert
   zu lassen - nur für den Fall, dass sie mit einer der Funktionen interagieren, die du auf unserer
   Website verwendest. Wenn du weiterhin nach weiteren Informationen suchst, kannst du uns unter <a
-    href="mailto:support@welcometomygarden.org">support@welcometomygarden.org</a
+    href="mailto:support@welcometomygarden.org"
   >
+    support@welcometomygarden.org
+  </a>
   kontaktieren.
 </p>
 

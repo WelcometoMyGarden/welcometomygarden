@@ -42,8 +42,10 @@ Simple anchor link component, mostly to avoid repeated styling -->
   onclick={handleClick}
   target={newtab ? '_blank' : undefined}
   rel="noopener"
-  class={className}>{@render children?.()}</a
+  class={className}
 >
+  {@render children?.()}
+</a>
 
 <style>
   a,

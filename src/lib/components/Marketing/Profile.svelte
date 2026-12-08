@@ -17,9 +17,9 @@
   </div>
   <Text is="span" size="l" class="name" weight="bold">{name}</Text>
   <!-- TODO: how to do this less hacky? -->
-  <Text is="span" size="l" class="role"
-    >{role === 'Cofondateur' && name == 'Manon' ? 'Cofondatrice' : role}</Text
-  >
+  <Text is="span" size="l" class="role">
+    {role === 'Cofondateur' && name == 'Manon' ? 'Cofondatrice' : role}
+  </Text>
   <Text is="p" class="intro">{@render children?.()}</Text>
 </div>
 

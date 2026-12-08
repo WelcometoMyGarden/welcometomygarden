@@ -76,9 +76,9 @@
             </ul>
           </div>
           <div class="mobile-continue">
-            <Button centered uppercase orange arrow onclick={() => (showMobilePricing = true)}
-              >{$t('become-superfan.modal.choose-membership')}</Button
-            >
+            <Button centered uppercase orange arrow onclick={() => (showMobilePricing = true)}>
+              {$t('become-superfan.modal.choose-membership')}
+            </Button>
           </div>
         </div>
         <div class="pricing">

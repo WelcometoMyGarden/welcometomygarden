@@ -186,9 +186,9 @@
         />
       </Elements>
       <div class="payment-button-section">
-        <Button type="submit" uppercase medium orange arrow loading={processingPayment} fullWidth
-          >{$_('payment-superfan.payment-section.pay-button')}</Button
-        >
+        <Button type="submit" uppercase medium orange arrow loading={processingPayment} fullWidth>
+          {$_('payment-superfan.payment-section.pay-button')}
+        </Button>
         <p class="terms">
           {@html $_('payment-superfan.terms', {
             values: {

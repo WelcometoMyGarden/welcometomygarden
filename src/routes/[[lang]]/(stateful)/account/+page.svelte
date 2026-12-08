@@ -206,8 +206,10 @@
                 link
                 orange={false}
                 target="_blank"
-                href={customerPortalLink ?? ''}>{$_('account.superfan.btn-manage')}</Button
+                href={customerPortalLink ?? ''}
               >
+                {$_('account.superfan.btn-manage')}
+              </Button>
             {/if}
           {:else if $user.stripeSubscription && isRenewalPeriod($user.stripeSubscription)}
             <!-- The invalid/expired subscription state is assumed from the alternative of the case above -->
@@ -318,9 +320,9 @@
       <section class="delete-account">
         <h2>{$_('account.delete.button-action')}</h2>
         <p class="description">{$_('account.delete.intro')}</p>
-        <Button xxsmall onclick={() => (showAccountDeletionModal = true)}
-          >{$_('account.delete.button-action')}</Button
-        >
+        <Button xxsmall onclick={() => (showAccountDeletionModal = true)}>
+          {$_('account.delete.button-action')}
+        </Button>
       </section>
     </div>
   </div>

@@ -56,8 +56,9 @@
     <ul class="legend">
       <li>
         <span class="swatch" style="background-color: rgb({LEGEND_COLORS.covered});"></span>
-        <span>{$_('map.every15km.legend.covered', { values: { radius: COVERAGE_RADIUS_KM } })}</span
-        >
+        <span>
+          {$_('map.every15km.legend.covered', { values: { radius: COVERAGE_RADIUS_KM } })}
+        </span>
       </li>
       <li>
         <span class="swatch" style="background-color: rgb({LEGEND_COLORS.gap});"></span>

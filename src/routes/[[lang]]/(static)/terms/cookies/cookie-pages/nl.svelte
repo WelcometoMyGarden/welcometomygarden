@@ -33,9 +33,9 @@
 <h3>3. Onze cookies</h3>
 <p>
   Als je een nieuwe bezoeker bent van onze website, proberen we alleen strikt noodzakelijke cookies
-  te gebruiken die nodig zijn om de diensten van <span class="notranslate"
-    >Welcome To My Garden</span
-  > aan te bieden. Indien mogelijk maken we gebruik van sessiecookies: cookies die automatisch verlopen
+  te gebruiken die nodig zijn om de diensten van <span class="notranslate">
+    Welcome To My Garden
+  </span> aan te bieden. Indien mogelijk maken we gebruik van sessiecookies: cookies die automatisch verlopen
   nadat je je browser hebt gesloten.
 </p>
 <p>
@@ -75,8 +75,9 @@
 <p>
   <a
     href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
-    >Webopslag</a
   >
+    Webopslag
+  </a>
   is een alternatieve technologie om informatie in je browser op te slaan, deze stukjes informatie slaan
   we op:
 </p>
@@ -111,8 +112,9 @@
         vorige pagina in je browser. Dit wordt nooit naar een webserver gestuurd.
         <a
           href="https://github.com/sveltejs/kit/blob/36b0168dfa487ad27c223090345e7d8d0ddaefff/packages/kit/src/runtime/client/client.js#L37-L40."
-          >Meer informatie op deze pagina</a
-        >.
+        >
+          Meer informatie op deze pagina
+        </a>.
       </td>
     </tr>
   </tbody>
@@ -124,8 +126,9 @@
   Firebase heeft een pagina waarop
   <a
     href="https://firebase.google.com/support/privacy/#examples-end-user-data-processed-by-firebase"
-    >wordt beschreven welke soort gegevens het opslaat</a
-  >. Houd er rekening mee dat we van Firebase alleen de services &quot;Cloud Functions for
+  >
+    wordt beschreven welke soort gegevens het opslaat
+  </a>. Houd er rekening mee dat we van Firebase alleen de services &quot;Cloud Functions for
   Firebase&quot;, &quot;Firebase Authentication&quot; en &quot;Cloud Firestore&quot; gebruiken. We
   hebben alle andere services uitgeschakeld of gebruiken deze niet.
 </p>

@@ -153,9 +153,9 @@
 
 <div class="container">
   <div class="pricing-description">
-    <svelte:element this={condensed ? 'h3' : 'h2'} id="pricing-title" class:condensed
-      >{$t('become-superfan.pricing-section.title')}</svelte:element
-    >
+    <svelte:element this={condensed ? 'h3' : 'h2'} id="pricing-title" class:condensed>
+      {$t('become-superfan.pricing-section.title')}
+    </svelte:element>
     <p id="pricing-description">{$t('become-superfan.pricing-section.description')}</p>
     {#if !condensed || isMobile}
       <Img class="members-bar" src={membersBarImg} />
@@ -185,8 +185,8 @@
     <SliderRadio bind:selectedOption={selectedRadioOption} {optionIdPrefix} />
   {/if}
   <div class="terms-checkbox">
-    <LabeledCheckbox name="accept-terms" bind:checked={acceptedTerms}
-      >{@html $_('become-superfan.pricing-section.terms-label', {
+    <LabeledCheckbox name="accept-terms" bind:checked={acceptedTerms}>
+      {@html $_('become-superfan.pricing-section.terms-label', {
         values: {
           termsLink: anchorText({
             href: $lr(routes.RULES),
@@ -195,8 +195,8 @@
             class: 'link'
           })
         }
-      })}</LabeledCheckbox
-    >
+      })}
+    </LabeledCheckbox>
     {#if continueError}
       <p class="error">{@html continueError}</p>
     {/if}
@@ -252,16 +252,19 @@
       href={createUrl($lr(routes.ABOUT_MEMBERSHIP), {}, 'faq')}
       onclick={() => trackEvent(PlausibleEvent.VISIT_MEMBERSHIP_FAQ, { source: analyticsSource })}
       newtab={$currentRoute !== routes.ABOUT_MEMBERSHIP}
-      >{$t('become-superfan.pricing-section.faq-link-text')}</Anchor
     >
+      {$t('become-superfan.pricing-section.faq-link-text')}
+    </Anchor>
     {$t('become-superfan.pricing-section.blog-post')}
     <Anchor
       href={membershipBlogLink($_, {
         // Old value: 'pricing_modal'
         utm_content: analyticsSource
       })}
-      newtab>{$t('become-superfan.pricing-section.blog-post-link-text')}</Anchor
+      newtab
     >
+      {$t('become-superfan.pricing-section.blog-post-link-text')}
+    </Anchor>
   </p>
 </div>
 

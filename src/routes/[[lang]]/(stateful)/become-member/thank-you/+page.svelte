@@ -21,9 +21,9 @@
         <div class="features">{@html $_('thank-you-superfan.top-section.features')}</div>
         <div class="outro">{@html $_('thank-you-superfan.top-section.outro')}</div>
         <div class="button">
-          <Button href={$lr(routes.MAP)} uppercase orange arrow
-            >{$_('thank-you-superfan.features-section.explore-features-button')}</Button
-          >
+          <Button href={$lr(routes.MAP)} uppercase orange arrow>
+            {$_('thank-you-superfan.features-section.explore-features-button')}
+          </Button>
         </div>
         <div class="closing-section">
           {@html $_('thank-you-superfan.closing-section.text', {

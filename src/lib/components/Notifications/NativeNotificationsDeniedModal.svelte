@@ -42,9 +42,9 @@
 
 <Modal className="native-notification-denied-modal" center closeButton onclose={close}>
   {#snippet title()}
-    <Text is="h1" weight="w600" size="l" class="title"
-      >{$_('push-notifications.native-permission-denied.title')}</Text
-    >
+    <Text is="h1" weight="w600" size="l" class="title">
+      {$_('push-notifications.native-permission-denied.title')}
+    </Text>
   {/snippet}
   {#snippet body()}
     <p>{$_('push-notifications.native-permission-denied.description')}</p>
@@ -65,8 +65,10 @@
         }}
         fullWidth
         small={true}
-        uppercase>{$_('push-notifications.native-permission-denied.button')}</Button
+        uppercase
       >
+        {$_('push-notifications.native-permission-denied.button')}
+      </Button>
     </div>
   {/snippet}
 </Modal>

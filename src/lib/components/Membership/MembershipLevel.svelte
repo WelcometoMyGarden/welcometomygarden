@@ -94,9 +94,9 @@
       <div class="per-year">
         <div>{$_('become-superfan.pricing-section.per-year')}</div>
         {#if value > 0}
-          <span class="per-month"
-            >(= €{value}{' '}{$_('become-superfan.pricing-section.per-month')})</span
-          >
+          <span class="per-month">
+            (= €{value}{' '}{$_('become-superfan.pricing-section.per-month')})
+          </span>
         {/if}
       </div>
     </div>

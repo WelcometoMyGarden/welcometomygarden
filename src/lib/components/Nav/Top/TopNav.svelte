@@ -25,10 +25,10 @@
     <div class="nav-extra">
       {#if $subscriptionJustEnded && $user?.stripeSubscription}
         <!-- renewal sub-case -->
-        <span
-          ><strong style="font-weight: 500;">
-            {$renewalNoticeContent?.prompt}</strong
-          >{' '}{@html $renewalNoticeContent?.answerHtml}
+        <span>
+          <strong style="font-weight: 500;">
+            {$renewalNoticeContent?.prompt}
+          </strong>{' '}{@html $renewalNoticeContent?.answerHtml}
         </span>
       {:else}
         <!-- generic banner, logic is configurable via $shouldShowBanner (don't exclude the renewal case there) -->
@@ -58,8 +58,9 @@
         <NavLink
           href={$lr(routes.RULES)}
           onclick={() => trackEvent(PlausibleEvent.VISIT_RULES, { source: 'top_navbar' })}
-          >{$_('generics.rules')}</NavLink
         >
+          {$_('generics.rules')}
+        </NavLink>
       </li>
       <li>
         <NavLink href={$lr(routes.ABOUT_US)}>{$_('generics.about-us')}</NavLink>
@@ -75,8 +76,10 @@
             href={$lr(routes.ABOUT_MEMBERSHIP)}
             onclick={() =>
               trackEvent(PlausibleEvent.VISIT_ABOUT_MEMBERSHIP, { source: 'top_navbar' })}
-            highlighted>{$_('generics.become-member')}</NavLink
+            highlighted
           >
+            {$_('generics.become-member')}
+          </NavLink>
         </li>
       {/if}
       {#if firstName}

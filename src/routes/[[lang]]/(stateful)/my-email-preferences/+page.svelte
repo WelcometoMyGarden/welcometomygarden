@@ -157,13 +157,13 @@
           })}
         {/if}
         <div class="submit">
-          <Button small uppercase onclick={submitPreferences} disabled={isSubmittingPreferences}
-            >{#if emailPreferences.news}
+          <Button small uppercase onclick={submitPreferences} disabled={isSubmittingPreferences}>
+            {#if emailPreferences.news}
               {$_('email-preferences.unsubscribe.unsubscribe')}
             {:else}
               {$_('email-preferences.resubscribe.resubscribe')}
-            {/if}</Button
-          >
+            {/if}
+          </Button>
         </div>
       {/if}
     </div>

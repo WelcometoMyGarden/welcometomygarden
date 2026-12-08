@@ -157,8 +157,10 @@
                     href={link}
                     onclick={() => (trackParams ? trackEvent.apply(null, trackParams) : undefined)}
                     rel="noopener"
-                    {target}>{linkTitle}</a
+                    {target}
                   >
+                    {linkTitle}
+                  </a>
                 </li>
               {/each}
             </ul>

@@ -32,8 +32,10 @@
   {onchange}
   class:transparent
   class:globe
-  class:fullBlock>{@render children?.()}</select
+  class:fullBlock
 >
+  {@render children?.()}
+</select>
 
 <style>
   select {

@@ -200,9 +200,9 @@
                 <Icon icon={uploadCloudIcon} />
               </div>
               <div class="drag-here">
-                <Text size="l" weight="bold"
-                  >{processedFiles?.succeeded.map((f) => cleanName(f.name)).join(', ')}</Text
-                >
+                <Text size="l" weight="bold">
+                  {processedFiles?.succeeded.map((f) => cleanName(f.name)).join(', ')}
+                </Text>
               </div>
               <div class="sub-text">
                 <Text>{$_('map.upload-route.added-to-map')}</Text>
@@ -215,9 +215,9 @@
   {/snippet}
   {#snippet controls()}
     <div class="modal-controls">
-      <Button uppercase small disabled={buttonDisabled} onclick={clickedConfirmButton}
-        >{buttonText}</Button
-      >
+      <Button uppercase small disabled={buttonDisabled} onclick={clickedConfirmButton}>
+        {buttonText}
+      </Button>
     </div>
   {/snippet}
 </Modal>

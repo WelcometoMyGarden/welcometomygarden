@@ -52,9 +52,9 @@
           <quote class="quote">〝{$_(quote.key)}〞</quote>
           <span class="name">{$_(name.key)}</span>
           <div class="controls">
-            <button class="previous" onclick={previous}
-              ><ViteSVG icon={arrowRightIcon}></ViteSVG></button
-            >
+            <button class="previous" onclick={previous}>
+              <ViteSVG icon={arrowRightIcon}></ViteSVG>
+            </button>
             <button class="next" onclick={next}><ViteSVG icon={arrowRightIcon}></ViteSVG></button>
           </div>
         </div>

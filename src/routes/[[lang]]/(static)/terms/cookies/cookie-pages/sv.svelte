@@ -33,10 +33,10 @@
 <h3>3. De cookies vi sätter</h3>
 <p>
   När du är en ny besökare på vår webbplats försöker vi bara sätta de cookies som är absolut
-  nödvändiga för att tillhandahålla tjänsterna från <span class="notranslate"
-    >Welcome To My Garden</span
-  >. När det är möjligt använder vi sessionscookies: cookies som upphör att gälla automatiskt när du
-  stänger din webbläsare.
+  nödvändiga för att tillhandahålla tjänsterna från <span class="notranslate">
+    Welcome To My Garden
+  </span>. När det är möjligt använder vi sessionscookies: cookies som upphör att gälla automatiskt
+  när du stänger din webbläsare.
 </p>
 <p>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies">HTTP-cookies</a>
@@ -76,8 +76,9 @@
 <p>
   <a
     href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
-    >Web storage</a
   >
+    Web storage
+  </a>
   är en alternativ teknik för att lagra information i din webbläsare. Vi sätter dessa informationsbitar
   automatiskt:
 </p>
@@ -112,8 +113,9 @@
         sida i din webbläsare. Detta skickas aldrig till någon webbserver.
         <a
           href="https://github.com/sveltejs/kit/blob/36b0168dfa487ad27c223090345e7d8d0ddaefff/packages/kit/src/runtime/client/client.js#L37-L40."
-          >Mer information på den här webbsidan.</a
         >
+          Mer information på den här webbsidan.
+        </a>
       </td>
     </tr>
   </tbody>
@@ -125,8 +127,9 @@
   fungerar korrekt. Firebase har en sida som beskriver
   <a
     href="https://firebase.google.com/support/privacy/#examples-end-user-data-processed-by-firebase"
-    >vilken typ av data den lagrar</a
-  >. Tänk på att vi från Firebase endast använder tjänsterna &quot;Cloud Functions for
+  >
+    vilken typ av data den lagrar
+  </a>. Tänk på att vi från Firebase endast använder tjänsterna &quot;Cloud Functions for
   Firebase&quot;, &quot;Firebase Authentication&quot; och &quot;Cloud Firestore&quot;. Vi har
   inaktiverat, eller använder inte, alla andra tjänster.
 </p>
@@ -162,9 +165,9 @@
   Förhoppningsvis har den här sidan klargjort saker för dig. Som tidigare nämnts, om det är något du
   är osäker på om du behöver eller inte, är det oftast säkrare att lämna cookies aktiverade - ifall
   det skulle interagera med någon av funktionerna du använder på vår webbplats. Om du fortfarande
-  letar efter mer information kan du kontakta oss på <a href="mailto:support@welcometomygarden.org"
-    >support@welcometomygarden.org</a
-  >.
+  letar efter mer information kan du kontakta oss på <a href="mailto:support@welcometomygarden.org">
+    support@welcometomygarden.org
+  </a>.
 </p>
 
 <style src="../style.css"></style>

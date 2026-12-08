@@ -88,8 +88,10 @@
                 link
                 orange
                 xsmall
-                target="_blank">{$_('about-superfan.video-section.blog-link-text')}</Button
+                target="_blank"
               >
+                {$_('about-superfan.video-section.blog-link-text')}
+              </Button>
             </div>
           </div>
         {/snippet}

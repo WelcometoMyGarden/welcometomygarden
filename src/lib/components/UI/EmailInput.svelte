@@ -57,8 +57,10 @@
       onclick={() => {
         value = emailSuggestion!.full;
         emailSuggestion = undefined;
-      }}>{emailSuggestion.full}</Button
-    >{$_('generics.question-mark')}
+      }}
+    >
+      {emailSuggestion.full}
+    </Button>{$_('generics.question-mark')}
   {/if}
 {/snippet}
 

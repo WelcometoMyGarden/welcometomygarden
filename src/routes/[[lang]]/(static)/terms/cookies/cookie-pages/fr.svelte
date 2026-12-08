@@ -35,10 +35,10 @@
 <h3>3. Les cookies mis en place</h3>
 <p>
   Lorsque vous êtes un nouveau visiteur sur notre site web, nous essayons de ne définir que les
-  cookies strictement nécessaires pour fournir les services de <span class="notranslate"
-    >Welcome To My Garden</span
-  >. Lorsque cela est possible, nous utilisons des cookies de session : des cookies qui expirent
-  automatiquement après la fermeture de votre navigateur.
+  cookies strictement nécessaires pour fournir les services de <span class="notranslate">
+    Welcome To My Garden
+  </span>. Lorsque cela est possible, nous utilisons des cookies de session : des cookies qui
+  expirent automatiquement après la fermeture de votre navigateur.
 </p>
 <p>
   Les <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies">HTTP Cookies</a> sont le principal
@@ -83,8 +83,9 @@
 <p>
   <a
     href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
-    >Web storage</a
   >
+    Web storage
+  </a>
   est une technologie alternative pour stocker des informations dans votre navigateur, nous définissons
   ces éléments d'information automatiquement :
 </p>
@@ -119,8 +120,9 @@
         page précédente dans votre navigateur. Cette information n'est jamais envoyée à un serveur
         web. <a
           href="https://github.com/sveltejs/kit/blob/36b0168dfa487ad27c223090345e7d8d0ddaefff/packages/kit/src/runtime/client/client.js#L37-L40."
-          >Plus d'informations sur ce site Web</a
-        >.
+        >
+          Plus d'informations sur ce site Web
+        </a>.
       </td>
     </tr>
   </tbody>
@@ -132,8 +134,9 @@
   l'application. Firebase dispose d'une page détaillant
   <a
     href="https://firebase.google.com/support/privacy/#examples-end-user-data-processed-by-firebase"
-    >le type de données qu'il stocke</a
-  >. N'oubliez pas qu'à partir de Firebase, nous utilisons uniquement les services &quot;Cloud
+  >
+    le type de données qu'il stocke
+  </a>. N'oubliez pas qu'à partir de Firebase, nous utilisons uniquement les services &quot;Cloud
   Functions for Firebase&quot;, &quot;Firebase Authentication&quot; et &quot;Cloud Firestore&quot;.
   Nous avons désactivé, ou n'utilisons pas, tous les autres services.
 </p>

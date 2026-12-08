@@ -25,19 +25,19 @@
 </p>
 <p>
   Se sei preoccupato per la tua privacy online, ti consigliamo di utilizzare un'estensione del
-  browser come <a href="https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/"
-    >Privacy Badger</a
-  >
+  browser come <a href="https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/">
+    Privacy Badger
+  </a>
   (Firefox), <a href="https://www.ghostery.com/ghostery-ad-blocker">Ghostery</a> (molti browser) o
   <a href="https://ublockorigin.com/">uBlock Origin</a> (molti browser).
 </p>
 <h3>3. I cookie che impostiamo</h3>
 <p>
   Quando sei un nuovo visitatore del nostro sito web, cerchiamo di impostare solo i cookie
-  strettamente necessari per fornire i servizi di <span class="notranslate"
-    >Welcome To My Garden</span
-  >. Quando possibile, utilizziamo cookie di sessione: cookie che scadono automaticamente dopo la
-  chiusura del browser.
+  strettamente necessari per fornire i servizi di <span class="notranslate">
+    Welcome To My Garden
+  </span>. Quando possibile, utilizziamo cookie di sessione: cookie che scadono automaticamente dopo
+  la chiusura del browser.
 </p>
 <p>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies">I cookie HTTP</a>
@@ -68,9 +68,9 @@
     </tr>
     <tr>
       <td>lang</td>
-      <td
-        >Quando indichi di voler utilizzare una lingua del sito diversa da quella del tuo browser.</td
-      >
+      <td>
+        Quando indichi di voler utilizzare una lingua del sito diversa da quella del tuo browser.
+      </td>
       <td>Per fornire il sito web nella lingua richiesta.</td>
       <td>A tempo indeterminato</td>
     </tr>
@@ -79,8 +79,9 @@
 <p>
   <a
     href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
-    >Il Web storage</a
   >
+    Il Web storage
+  </a>
   è una tecnologia alternativa per memorizzare informazioni nel tuo browser; impostiamo automaticamente
   questi elementi di informazione:
 </p>
@@ -116,8 +117,9 @@
         alla pagina precedente nel tuo browser. Questo non viene mai inviato ad alcun server web.
         <a
           href="https://github.com/sveltejs/kit/blob/36b0168dfa487ad27c223090345e7d8d0ddaefff/packages/kit/src/runtime/client/client.js#L37-L40."
-          >Maggiori informazioni su questa pagina web.</a
         >
+          Maggiori informazioni su questa pagina web.
+        </a>
       </td>
     </tr>
   </tbody>
@@ -129,8 +131,9 @@
   correttamente. Firebase ha una pagina che descrive nel dettaglio
   <a
     href="https://firebase.google.com/support/privacy/#examples-end-user-data-processed-by-firebase"
-    >quali tipi di dati memorizza</a
-  >. Tieni presente che di Firebase utilizziamo solo i servizi &quot;Cloud Functions for
+  >
+    quali tipi di dati memorizza
+  </a>. Tieni presente che di Firebase utilizziamo solo i servizi &quot;Cloud Functions for
   Firebase&quot;, &quot;Firebase Authentication&quot; e &quot;Cloud Firestore&quot;. Abbiamo
   disattivato, o non utilizziamo, tutti gli altri servizi.
 </p>
@@ -148,9 +151,9 @@
 </p>
 <p>
   A differenza di molte altre soluzioni di analisi, Plausible
-  <a href="https://plausible.io/privacy-focused-web-analytics"
-    >non memorizza <em>alcun</em> cookie</a
-  >
+  <a href="https://plausible.io/privacy-focused-web-analytics">
+    non memorizza <em>alcun</em> cookie
+  </a>
   né dati del sito nel tuo browser. Questo significa che noi, o il nostro fornitore di servizi di analisi,
   <strong><em>non</em> possiamo:</strong>
 </p>
@@ -169,8 +172,10 @@
   qualcosa di cui non sei sicuro se hai bisogno o meno, di solito è più sicuro lasciare i cookie
   attivati, nel caso in cui interagiscano con una delle funzionalità che utilizzi sul nostro sito.
   Se sei ancora alla ricerca di maggiori informazioni, puoi contattarci all'indirizzo <a
-    href="mailto:support@welcometomygarden.org">support@welcometomygarden.org</a
-  >.
+    href="mailto:support@welcometomygarden.org"
+  >
+    support@welcometomygarden.org
+  </a>.
 </p>
 
 <style src="../style.css"></style>

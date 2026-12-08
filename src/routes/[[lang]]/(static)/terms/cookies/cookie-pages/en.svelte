@@ -25,8 +25,10 @@
 </p>
 <p>
   If you are concerned about your online privacy, we recommend using a browser extension like <a
-    href="https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/">Privacy Badger</a
+    href="https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/"
   >
+    Privacy Badger
+  </a>
   (Firefox), <a href="https://www.ghostery.com/ghostery-ad-blocker">Ghostery</a> (many browsers) or
   <a href="https://ublockorigin.com/">uBlock Origin</a> (many browsers).
 </p>
@@ -74,8 +76,9 @@
 <p>
   <a
     href="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API/Using_the_Web_Storage_API"
-    >Web storage</a
   >
+    Web storage
+  </a>
   is an alternative technology to store information in your browser, we set these pieces of information
   automatically:
 </p>
@@ -110,8 +113,9 @@
         your browser. This is never sent to any web server.
         <a
           href="https://github.com/sveltejs/kit/blob/36b0168dfa487ad27c223090345e7d8d0ddaefff/packages/kit/src/runtime/client/client.js#L37-L40."
-          >More info on this web page.</a
         >
+          More info on this web page.
+        </a>
       </td>
     </tr>
   </tbody>
@@ -123,8 +127,9 @@
   detailing
   <a
     href="https://firebase.google.com/support/privacy/#examples-end-user-data-processed-by-firebase"
-    >what kind of data it stores</a
-  >. Keep in mind that from Firebase, we only use the services “Cloud Functions for Firebase”,
+  >
+    what kind of data it stores
+  </a>. Keep in mind that from Firebase, we only use the services “Cloud Functions for Firebase”,
   “Firebase Authentication” and the “Cloud Firestore”. We have disabled, or are not using, all other
   services.
 </p>
@@ -142,9 +147,9 @@
 </p>
 <p>
   Contrary to many other analytics solutions, Plausible
-  <a href="https://plausible.io/privacy-focused-web-analytics"
-    >does not store <em>any</em> cookies</a
-  >
+  <a href="https://plausible.io/privacy-focused-web-analytics">
+    does not store <em>any</em> cookies
+  </a>
   or site data in your browser. This means we, or our analytics service provider, can
   <strong><em>not</em>:</strong>
 </p>
@@ -162,9 +167,9 @@
   Hopefully this page has clarified things for you. As previously mentioned, if there is anything
   that you aren't sure you need or not, it's usually safer to leave cookies enabled - just in case
   it does interact with one of the features you use on our site. If you are still looking for more
-  information, you can contact us at <a href="mailto:support@welcometomygarden.org"
-    >support@welcometomygarden.org</a
-  >.
+  information, you can contact us at <a href="mailto:support@welcometomygarden.org">
+    support@welcometomygarden.org
+  </a>.
 </p>
 
 <style src="../style.css"></style>

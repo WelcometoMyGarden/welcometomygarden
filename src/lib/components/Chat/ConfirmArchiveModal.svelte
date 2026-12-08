@@ -61,9 +61,9 @@
   {#snippet controls()}
     <div class="actions">
       <Button uppercase inverse onclick={close} {...buttonProps}>{$_('generics.cancel')}</Button>
-      <Button medium uppercase onclick={performConfirmedArchive} {...buttonProps}
-        >{$_('chat.confirm-archive.confirm')}</Button
-      >
+      <Button medium uppercase onclick={performConfirmedArchive} {...buttonProps}>
+        {$_('chat.confirm-archive.confirm')}
+      </Button>
     </div>
   {/snippet}
   <!-- <div class="actions">

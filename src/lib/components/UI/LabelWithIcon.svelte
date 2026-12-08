@@ -51,9 +51,9 @@
       <Icon {icon} />
     </div>
   {/if}
-  <span class="label" title={ellipsis ? title : undefined} class:ellipsis
-    >{@render children?.()}</span
-  >
+  <span class="label" title={ellipsis ? title : undefined} class:ellipsis>
+    {@render children?.()}
+  </span>
 </label>
 
 <style>

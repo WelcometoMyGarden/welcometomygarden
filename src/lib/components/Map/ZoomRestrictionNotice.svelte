@@ -57,6 +57,8 @@
     preventing
     track={[PlausibleEvent.OPEN_MEMBERSHIP_MODAL, { source: 'zoom_notice' }]}
     {onclick}
-    newtab>{$_('generics.become-member')}</Anchor
-  >{' '}{$_('map.zoom-restriction-notice')}.
+    newtab
+  >
+    {$_('generics.become-member')}
+  </Anchor>{' '}{$_('map.zoom-restriction-notice')}.
 </MapNotice>

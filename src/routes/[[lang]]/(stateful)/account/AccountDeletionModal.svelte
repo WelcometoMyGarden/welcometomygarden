@@ -161,13 +161,13 @@
                   prompt: verificationPrompt
                 }
               })}
-              <label for="verification"
-                >{$_('account.delete.modal.delete-field-label', {
+              <label for="verification">
+                {$_('account.delete.modal.delete-field-label', {
                   values: {
                     prompt: verificationPrompt
                   }
-                })}</label
-              >
+                })}
+              </label>
               <TextInput
                 name="verification"
                 id="verification"
@@ -204,8 +204,10 @@
         danger
         uppercase
         small
-        onclick={onConfirmDeletion}>{$_('account.delete.button-action')}</Button
+        onclick={onConfirmDeletion}
       >
+        {$_('account.delete.button-action')}
+      </Button>
     </div>
   {/snippet}
 </Modal>
