@@ -8,8 +8,8 @@ const { supabase } = require('../supabase');
 const { shouldReplicateRuntime } = require('../sharedConfig');
 
 /**
- * Cloud Function handler intended to run on a Firebase Auth user creation event:
- * https://firebase.google.com/docs/reference/functions/firebase-functions.auth.userbuilder.md#authuserbuilderoncreate
+ * Handler for the Firebase Auth user creation event, called with the event's user record:
+ * https://firebase.google.com/docs/functions/auth-events#trigger-function-on-user-creation
  * @param {UserRecord} user
  */
 module.exports = async (user) => {

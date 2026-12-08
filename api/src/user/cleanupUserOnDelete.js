@@ -162,8 +162,8 @@ async function deleteFirebaseData(user, userPrivate) {
  */
 
 /**
- * Cloud Function handler intended to run on a Firebase Auth user deletion event:
- * https://firebase.google.com/docs/reference/functions/firebase-functions.auth.userbuilder.md#authuserbuilderondelete
+ * Handler for the Firebase Auth user deletion event, called with the event's user record:
+ * https://firebase.google.com/docs/functions/auth-events#trigger-function-on-user-deletion
  * @param {UserRecord} user
  */
 exports.cleanupUserOnDelete = async (user) => {

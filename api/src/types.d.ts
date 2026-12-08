@@ -1,7 +1,6 @@
 import type { FirestoreEvent as FE, FirestoreAuthEvent as FAE } from 'firebase-functions/firestore';
 import type { DocumentSnapshot as DS, Timestamp } from '@google-cloud/firestore';
 import type { CallableRequest as CR } from 'firebase-functions/https';
-import type { CallableContext as CC } from 'firebase-functions/v1/https';
 import type { TaskQueue as TQ } from 'firebase-admin/functions';
 import type { Change as Ch } from 'firebase-functions';
 import type { DocumentData } from '@google-cloud/firestore';
@@ -166,10 +165,6 @@ declare global {
 
   type SupportedLanguage = import('../../src/lib/types/general').SupportedLanguage;
   type MainLanguage = import('../../src/lib/types/general').MainLanguage;
-
-  namespace FV1 {
-    type CallableContext = CC;
-  }
 
   /**
    * Functions v2

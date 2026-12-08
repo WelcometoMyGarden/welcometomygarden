@@ -134,7 +134,7 @@ firebase deploy --project prod --only \
 functions:indexCallable,\
 functions:handleRenewalsV2,\
 functions:handleStripeWebhookV2,\
-functions:onAuthUserDelete
+functions:onAuthUserDeleteV2
 ```
 
 **Full production deploy**
@@ -151,13 +151,15 @@ firebase deploy --project prod --only functions
 
 **Full staging deploy**
 
-In staging (wtmg-dev), not all functions are relevant. These are relevant functions (sorted alphabetically, v1 functions on the bottom):
+In staging (wtmg-dev), not all functions are relevant. These are relevant functions (sorted alphabetically):
 
 ```sh
 firebase deploy --project staging --only \
 functions:checkContactCreation,\
 functions:handleStripeWebhookV2,\
 functions:indexCallable,\
+functions:onAuthUserCreateV2,\
+functions:onAuthUserDeleteV2,\
 functions:onCampsiteCreateV2,\
 functions:onCampsiteDeleteV2,\
 functions:onCampsiteWriteV2,\
@@ -168,9 +170,7 @@ functions:onUserWriteV2,\
 functions:parseInboundEmailV2,\
 functions:sendMessage,\
 functions:updateEmail,\
-functions:regenerateGardenIndex,\
-functions:onAuthUserCreate,\
-functions:onAuthUserDelete
+functions:regenerateGardenIndex
 ```
 
 These are the functions omitted from staging:

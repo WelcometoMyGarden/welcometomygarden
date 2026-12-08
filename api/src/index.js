@@ -1,5 +1,7 @@
 const { setGlobalOptions, onInit } = require('firebase-functions/v2');
+const { RESET_VALUE } = require('firebase-functions/v2/options');
 const { onRequest, onCall } = require('firebase-functions/v2/https');
+const { onUserCreated, onUserDeleted } = require('firebase-functions/v2/identity');
 const { onSchedule } = require('firebase-functions/v2/scheduler');
 const {
   onDocumentCreated,
@@ -31,7 +33,6 @@ if (!getApps().length) {
   }
 }
 
-const { region: regionV1, RESET_VALUE } = require('firebase-functions/v1');
 const { updateEmail } = require('./auth');
 const { onMessageCreate, onChatCreate } = require('./chat');
 const { onPushRegistrationWrite } = require('./user/onPushRegistrationWrite');
@@ -106,10 +107,8 @@ const whenSendGridSyncing =
   (...args) =>
     guardOn(!isContactSyncDisabled(), func)(...args);
 
-// Firebase functions v1 regions; still required for auth trigger functions.
 // This is in Belgium! All new functions should be deployed here.
 const DEFAULT_REGION = 'europe-west1';
-const euWest1V1 = regionV1(DEFAULT_REGION);
 
 // set v2 function global options
 setGlobalOptions({
@@ -164,8 +163,12 @@ exports.handleManageSubscription = onRequest(
 exports.errorLogTunnel = onRequest(resetFunctionsV2DefaultHttpsOptions, errorLogTunnel);
 
 // Firebase Auth triggers
-exports.onAuthUserDelete = euWest1V1.auth.user().onDelete(cleanupUserOnDelete);
-exports.onAuthUserCreate = euWest1V1.auth.user().onCreate(onAuthUserCreate);
+exports.onAuthUserDeleteV2 = onUserDeleted(resetFunctionsV2DefaultHttpsOptions, (event) =>
+  cleanupUserOnDelete(event.data)
+);
+exports.onAuthUserCreateV2 = onUserCreated(resetFunctionsV2DefaultHttpsOptions, (event) =>
+  onAuthUserCreate(event.data)
+);
 
 // Firestore triggers: users
 exports.onUserPrivateWriteV2 = onDocumentWritten(

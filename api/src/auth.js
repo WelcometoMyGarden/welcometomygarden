@@ -15,8 +15,7 @@ const { FirebaseAuthError } = require('firebase-admin/auth');
  * Checks whether the given context represents an admin user.
  *
  * @private
- * TODO: is this going to be used in both v1 and v2 contexts?
- * @param {FV1.CallableContext | FV2.CallableRequest } context
+ * @param {FV2.CallableRequest } context
  * @throws when the context is not representing an admin
  * @returns {Promise<UserRecord>} adminUser
  */
