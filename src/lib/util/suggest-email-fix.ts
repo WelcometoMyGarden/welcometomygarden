@@ -1,6 +1,6 @@
 import logger from '$lib/util/logger';
 import emailSpellChecker from '@zootools/email-spell-checker';
-import distance from '@zootools/email-spell-checker/dist/lib/helpers/sift3Distance';
+import distance from '@zootools/email-spell-checker/dist/lib/fuzzy-detection/sift3-distance';
 
 // See https://github.com/smashsend/email-spell-checker/issues/33#issuecomment-2040235109
 const mailcheckDistance = (domain: string, knownDomain: string) => {
