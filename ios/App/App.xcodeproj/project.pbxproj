@@ -33,6 +33,8 @@
 		43F0000000000000000000D5 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 43F0000000000000000000B5 /* FirebaseMessaging */; };
 		ABCDEF012E798B3F00E9FA02 /* OfflineGateViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF012E798B3F00E9FA01 /* OfflineGateViewController.swift */; };
 		ABCDEF012E798B3F00E9FA03 /* OfflineGateViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF012E798B3F00E9FA01 /* OfflineGateViewController.swift */; };
+		ABCDEF012E798B3F00E9FA12 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF012E798B3F00E9FA11 /* SceneDelegate.swift */; };
+		ABCDEF012E798B3F00E9FA13 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABCDEF012E798B3F00E9FA11 /* SceneDelegate.swift */; };
 		ABCDEF012E798B3F00E9FB11 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ABCDEF012E798B3F00E9FB01 /* Montserrat-SemiBold.ttf */; };
 		ABCDEF012E798B3F00E9FB12 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = ABCDEF012E798B3F00E9FB01 /* Montserrat-SemiBold.ttf */; };
 /* End PBXBuildFile section */
@@ -54,6 +56,7 @@
 		504EC3131FED79650016851F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		50B271D01FEDC1A000F3C39B /* public */ = {isa = PBXFileReference; lastKnownFileType = folder; path = public; sourceTree = "<group>"; };
 		ABCDEF012E798B3F00E9FA01 /* OfflineGateViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineGateViewController.swift; sourceTree = "<group>"; };
+		ABCDEF012E798B3F00E9FA11 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		ABCDEF012E798B3F00E9FB01 /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -145,6 +148,7 @@
 				50379B222058CBB4000EE86E /* capacitor.config.json */,
 				504EC3071FED79650016851F /* AppDelegate.swift */,
 				ABCDEF012E798B3F00E9FA01 /* OfflineGateViewController.swift */,
+				ABCDEF012E798B3F00E9FA11 /* SceneDelegate.swift */,
 				504EC30B1FED79650016851F /* Main.storyboard */,
 				504EC30E1FED79650016851F /* Assets.xcassets */,
 				504EC3101FED79650016851F /* LaunchScreen.storyboard */,
@@ -298,6 +302,7 @@
 			files = (
 				43B6BF8F2E798B3F00E9FA7C /* AppDelegate.swift in Sources */,
 				ABCDEF012E798B3F00E9FA02 /* OfflineGateViewController.swift in Sources */,
+				ABCDEF012E798B3F00E9FA12 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -307,6 +312,7 @@
 			files = (
 				504EC3081FED79650016851F /* AppDelegate.swift in Sources */,
 				ABCDEF012E798B3F00E9FA03 /* OfflineGateViewController.swift in Sources */,
+				ABCDEF012E798B3F00E9FA13 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

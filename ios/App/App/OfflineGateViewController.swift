@@ -4,7 +4,7 @@ import Network
 import Capacitor
 
 /// Shared store for deep links that arrive while the app is offline, so they can be re-applied once
-/// connectivity is restored and the remote site loads. Populated from `AppDelegate` (custom URL
+/// connectivity is restored and the remote site loads. Populated from `SceneDelegate` (custom URL
 /// schemes and Universal Links) and consumed by `OfflineGateViewController`.
 final class OfflinePendingLink {
     static let shared = OfflinePendingLink()
@@ -448,7 +448,7 @@ public class WtmgServerPlugin: CAPPlugin, CAPBridgedPlugin {
     private func rebuildWebView() {
         DispatchQueue.main.async { [weak self] in
             let window = self?.bridge?.viewController?.view.window
-                ?? (UIApplication.shared.delegate as? AppDelegate)?.window
+                ?? UIApplication.shared.connectedScenes.compactMap { ($0 as? UIWindowScene)?.keyWindow }.first
             window?.rootViewController = OfflineGateViewController()
             window?.makeKeyAndVisible()
         }
