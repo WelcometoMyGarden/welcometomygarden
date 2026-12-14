@@ -39,6 +39,14 @@ exports.sendgridListedFieldIdParam = defineString('SENDGRID_FIELD_IDS_LISTED');
 exports.sendgridGardenPhotoFieldIdParam = defineString('SENDGRID_FIELD_IDS_GARDEN_PHOTO');
 
 exports.sendgridWtmgNewsletterListId = defineString('SENDGRID_NEWSLETTER_LIST_ID');
+
+const sendgridInboundParsePublicKeyParam = defineString('SENDGRID_INBOUND_PARSE_PUBLIC_KEY', {
+  description:
+    'Public key of the signing security policy attached to the Inbound Parse webhook (base64 DER, as SendGrid returns it). Requests without a valid signature are rejected; when empty, all requests are rejected, except in the Functions emulator, where verification is skipped.',
+  default: ''
+});
+exports.getSendgridInboundParsePublicKey = () => sendgridInboundParsePublicKeyParam.value();
+
 //
 // NOTE on potentially using last_sign_in_time in the future: For last_sign_in_time to be representative, we need to update this when somebody logs in.
 // Takes some more setup:

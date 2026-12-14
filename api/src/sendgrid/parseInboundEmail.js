@@ -11,6 +11,12 @@ const { sendEmailReplyError } = require('../mail');
 const { auth } = require('../firebase');
 const { usersPrivateDoc } = require('../collections');
 const { sendPlausibleEvent } = require('../util/plausible');
+const { getSendgridInboundParsePublicKey } = require('../sharedConfig');
+const {
+  verifyWebhookSignature,
+  SIGNATURE_HEADER,
+  TIMESTAMP_HEADER
+} = require('./verifyWebhookSignature');
 
 // Our sample email is 12 094 chars long, so 30K should be reasonable.
 const MAX_EMAIL_LENGTH_CHARS = 30000;
@@ -216,6 +222,46 @@ Sender IP: ${senderIP}`);
 };
 
 /**
+ * Checks that the request was sent by SendGrid, using the signature of the security policy
+ * attached to the Inbound Parse webhook.
+ * https://www.twilio.com/docs/sendgrid/for-developers/parsing-email/securing-your-parse-webhooks
+ * @param {FV2.Request} req
+ * @returns {boolean}
+ */
+const isSignedBySendGrid = (req) => {
+  const publicKey = getSendgridInboundParsePublicKey();
+  if (!publicKey) {
+    if (process.env.FUNCTIONS_EMULATOR === 'true') {
+      logger.warn(
+        'SENDGRID_INBOUND_PARSE_PUBLIC_KEY is not set, skipping signature verification in the emulator'
+      );
+      return true;
+    }
+    logger.error('SENDGRID_INBOUND_PARSE_PUBLIC_KEY is not set, rejecting inbound email');
+    return false;
+  }
+
+  const signature = req.get(SIGNATURE_HEADER);
+  const timestamp = req.get(TIMESTAMP_HEADER);
+  if (!signature || !timestamp) {
+    logger.warn('Inbound email request is missing the SendGrid signature or timestamp header');
+    return false;
+  }
+
+  const isValid = verifyWebhookSignature({
+    publicKey,
+    // Firebase already reads the stream and saves it into a buffer
+    payload: req.rawBody,
+    signature,
+    timestamp
+  });
+  if (!isValid) {
+    logger.warn('Inbound email request has an invalid SendGrid signature');
+  }
+  return isValid;
+};
+
+/**
  *
  * See https://docs.sendgrid.com/for-developers/parsing-email/setting-up-the-inbound-parse-webhook
  * We use the non-raw webhook.
@@ -226,6 +272,13 @@ exports.parseInboundEmail = async (req, res) => {
   if (req.method !== 'POST') {
     logger.log('Not a POST');
     res.status(405).send('Method not allowed');
+    return;
+  }
+
+  // Reject before parsing anything: an unverified request must not lead to a chat message,
+  // nor to an error email to its (forgeable) sender.
+  if (!isSignedBySendGrid(req)) {
+    res.status(403).send('Forbidden');
     return;
   }
 

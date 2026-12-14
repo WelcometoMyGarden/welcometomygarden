@@ -67,6 +67,7 @@ You will need several environment files for the backend in the `api` directory: 
 - `SENDGRID_MARKETING_KEY`: a SendGrid API key only used to perform operations with the SendGrid Marketing API (e.g. syncing contacts). This key differs between the production & staging environments.
 - `SENDGRID_FIELD_IDS_*`: a map of SendGrid Custom Field IDs to be used with contact syncing.
 - `SENDGRID_INBOUND_PARSE_EMAIL`: the email address to which chat response emails should be sent (see [SendGrid Inbound Parse](https://docs.sendgrid.com/ui/account-and-settings/inbound-parse))
+- `SENDGRID_INBOUND_PARSE_PUBLIC_KEY`: the public key of the signing [security policy](https://www.twilio.com/docs/sendgrid/for-developers/parsing-email/securing-your-parse-webhooks) attached to the Inbound Parse webhook, as SendGrid returns it (base64). `parseInboundEmailV2` rejects requests without a valid signature. When empty, it rejects all requests, except in the Functions emulator, where it skips verification.
 
 **For Supabase (read-only analytics replica)**
 
